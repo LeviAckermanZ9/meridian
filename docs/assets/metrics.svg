@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1320"/><stop offset="1" stop-color="#05080e"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7fa6d6" stroke-opacity=".05"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="card"><rect width="1200" height="270" rx="16"/></clipPath>
+</defs>
+<style>@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}} .blink{animation:blink 2s ease-in-out infinite} </style>
+<g clip-path="url(#card)"><rect width="1200" height="270" fill="url(#bg)"/><rect width="1200" height="270" fill="url(#grid)"/>
+<g transform="translate(150,105)"><circle r="62" fill="none" stroke="#1d2b3d" stroke-width="6"/>
+<circle r="74" fill="none" stroke="#6fdccf" stroke-opacity=".35" stroke-dasharray="1 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/></circle>
+<circle r="62" fill="none" stroke="#6fdccf" stroke-width="6" stroke-linecap="round" stroke-dasharray="389.6" stroke-dashoffset="5.4" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="389.6;5.4;5.4;389.6" keyTimes="0;0.15;.94;1" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></circle>
+<text y="9" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e7eef6">98.6%</text>
+<text y="112" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2" fill="#6fdccf">LINK PRECISION</text>
+<text y="134" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8a9bb0">4,096 / 4,154 passes</text></g><g transform="translate(450,105)"><circle r="62" fill="none" stroke="#1d2b3d" stroke-width="6"/>
+<circle r="74" fill="none" stroke="#8fb4ff" stroke-opacity=".35" stroke-dasharray="1 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="35s" repeatCount="indefinite"/></circle>
+<circle r="62" fill="none" stroke="#8fb4ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="389.6" stroke-dashoffset="11.8" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="389.6;11.8;11.8;389.6" keyTimes="0;0.18;.94;1" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></circle>
+<text y="9" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e7eef6">97.0%</text>
+<text y="112" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2" fill="#8fb4ff">CLEAN ORBITS</text>
+<text y="134" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8a9bb0">992 / 1,023 orbits</text></g><g transform="translate(750,105)"><circle r="62" fill="none" stroke="#1d2b3d" stroke-width="6"/>
+<circle r="74" fill="none" stroke="#f0b45a" stroke-opacity=".35" stroke-dasharray="1 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/></circle>
+<circle r="62" fill="none" stroke="#f0b45a" stroke-width="6" stroke-linecap="round" stroke-dasharray="389.6" stroke-dashoffset="0.5" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="389.6;0.5;0.5;389.6" keyTimes="0;0.21;.94;1" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></circle>
+<text y="9" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e7eef6">99.9%</text>
+<text y="112" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2" fill="#f0b45a">IDENTIFICATION</text>
+<text y="134" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8a9bb0">1,452 / 1,454 correct</text></g><g transform="translate(1050,105)"><circle r="62" fill="none" stroke="#1d2b3d" stroke-width="6"/>
+<circle r="74" fill="none" stroke="#c3a6ff" stroke-opacity=".35" stroke-dasharray="1 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="45s" repeatCount="indefinite"/></circle>
+<circle r="62" fill="none" stroke="#c3a6ff" stroke-width="6" stroke-linecap="round" stroke-dasharray="389.6" stroke-dashoffset="0" transform="rotate(-90)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="389.6;0;0;389.6" keyTimes="0;0.24;.94;1" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.5 0 .5 1"/></circle>
+<text y="9" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#e7eef6">0.76 km</text>
+<text y="112" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2" fill="#c3a6ff">NEXT-DAY ERROR</text>
+<text y="134" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8a9bb0">median forward miss</text></g></g>
+<rect x=".5" y=".5" width="1199" height="269" rx="16" fill="none" stroke="#1d2b3d"/>
+<g fill="none" stroke="#f0b45a" stroke-opacity=".7" stroke-width="1.5"><path d="M10 28V10H28" /><path d="M1172 10H1190V28" /><path d="M1190 242V260H1172" /><path d="M28 260H10V242" /></g>
+</svg>
