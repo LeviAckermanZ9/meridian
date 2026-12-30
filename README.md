@@ -193,6 +193,7 @@ pip install pytest && python -m pytest pipeline
 | **Observations** | [SatNOGS Optical contributors](https://optical.satnogs.org), CC BY-SA 4.0 |
 | **Reference orbits** | [Space-Track.org](https://www.space-track.org) |
 | **Full credits** | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+| **Security** | [SECURITY.md](SECURITY.md) |
 | **Code** | [MIT License](LICENSE), Copyright 2026 Archie Bakshi |
 
 <img src="docs/assets/footer.svg" width="100%" alt="Meridian, built by Archie Bakshi" />
