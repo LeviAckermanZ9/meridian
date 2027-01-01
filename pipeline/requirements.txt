@@ -2,5 +2,5 @@ numpy>=2.0
 scipy>=1.13
 pandas>=2.2
 pyarrow>=16
-sgp4>=2.23
+sgp4>=2.27
 requests>=2.31
